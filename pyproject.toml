@@ -5,7 +5,7 @@ description = "This repository is a python script run via docker to shutdown my 
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "ggshield>=1.36.0",
+    "ggshield>=1.49.0",
     "pytest>=8.3.4",
     "pytest-playwright>=0.7.0",
     "pytz>=2025.1",
