@@ -9,5 +9,5 @@ dependencies = [
     "pytest>=8.3.4",
     "pytest-playwright>=0.7.0",
     "pytz>=2025.1",
-    "websockets>=14.2",
+    "websockets>=16.0",
 ]
